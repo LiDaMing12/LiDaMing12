@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+This is my first try github,I am unrderstanding this tool.
 <!--
 **LiDaMing12/LiDaMing12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
